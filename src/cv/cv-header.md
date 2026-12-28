@@ -1,4 +1,4 @@
-# Andrei Grama(kov) - Embedded Systems Engineer
+# Andrei Gramakov - Embedded Systems Engineer
 <!--  -->
 <br>
 <br>

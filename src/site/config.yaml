@@ -2,14 +2,14 @@ baseURL: 'https://an-dr.dev'
 languageCode: 'en-us'
 pagination.pagerSize: 3
 theme: 'maverick-mod'
-title: 'Andrei Grama(kov)'
+title: 'Andrei Gramakov'
 
 permalinks:
   pages: '/:slug'
 
 params:
-  author: 'Andrei Grama(kov)'
-  description: 'Personal page of Andrei Grama(kov)'
+  author: 'Andrei Gramakov'
+  description: 'Personal page of Andrei Gramakov'
   logo: '/assets/favicon-package/favicon.ico'
   comments:
     enabled: true
