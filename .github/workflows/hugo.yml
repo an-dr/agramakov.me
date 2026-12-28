@@ -58,7 +58,7 @@ jobs:
         run: |
           hugo -s ./src/site \
             --minify \
-            --baseURL "https://agramakov.me"
+            --baseURL "https://an-dr.dev"
             
       - name: Upload artifact
         uses: actions/upload-artifact@v4

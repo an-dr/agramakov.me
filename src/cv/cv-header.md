@@ -5,5 +5,5 @@
 <!--  -->
 
 <div style="text-align: right">Current Version: DD-MMM-YYYY</div>
-<div style="text-align: right">Latest version: <a href="https://agramakov.me/cv">agramakov.me/cv</a></div>
-<div style="text-align: right">[PDF]: <a href="https://agramakov.me/cv-pdf">agramakov.me/cv-pdf</a></div>
+<div style="text-align: right">Latest version: <a href="https://an-dr.dev/cv">an-dr.dev/cv</a></div>
+<div style="text-align: right">[PDF]: <a href="https://an-dr.dev/cv-pdf">an-dr.dev/cv-pdf</a></div>

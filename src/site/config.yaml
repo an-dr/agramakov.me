@@ -1,4 +1,4 @@
-baseURL: 'https://agramakov.me'
+baseURL: 'https://an-dr.dev'
 languageCode: 'en-us'
 pagination.pagerSize: 3
 theme: 'maverick-mod'
@@ -19,7 +19,7 @@ params:
 menu:
   main:
     - name: 'BLOG'
-      url: 'https://agramakov.me/blog'
+      url: 'https://an-dr.dev/blog'
       weight: -100
       
     - name: 'CV PAGE'
@@ -27,7 +27,7 @@ menu:
       weight: -110
       
     #- name: 'CV PDF'
-    #  url: 'https://agramakov.me/cv-pdf'
+    #  url: 'https://an-dr.dev/cv-pdf'
     #  weight: -110
 
 markup:

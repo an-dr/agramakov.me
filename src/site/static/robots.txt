@@ -1,3 +1,5 @@
 User-agent: *
 Disallow:
-Sitemap: https://agramakov.me/sitemap.xml
+Sitemap: https://an-dr.dev/sitemap.xml
+Sitemap: https://an-dr.dev/blog/sitemap.xml
+Sitemap: https://an-dr.dev/photography/wp-sitemap.xml

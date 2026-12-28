@@ -2,14 +2,14 @@
 **CONTACT INFO**
 
 - Location: [Prague, Czech Republic](https://maps.app.goo.gl/KjscVC4VDEHavFrL6)
-- E-mail: [mail@agramakov.me](mailto:mail@agramakov.me)
+- E-mail: [andrei@an-dr.dev](mailto:andrei@an-dr.dev)
 - Phone:  <a href="tel:+420725332130">+420 725 332 130</a>
 
 **LINKS**
 
 - LinkedIn: https://www.linkedin.com/in/agrama/
 - GitHub: https://github.com/an-dr
-- Personal Page: https://agramakov.me/
+- Personal Page: https://an-dr.dev/
 
 ## Profile
 
@@ -26,7 +26,7 @@ and support my team in the development process.
 
 ## Skills
 
-> **Portfolio online**: [agramakov.me/portfolio](https://agramakov.me/portfolio)<br />
+> **Portfolio online**: [an-dr.dev/portfolio](https://an-dr.dev/portfolio)<br />
 > (code examples, open source projects, etc.)
 
 <br>
