@@ -9,6 +9,7 @@ permalinks:
 
 params:
   author: 'Andrei Gramakov'
+  subtitle: 'Human in development. Also software architect.'
   description: 'Personal page of Andrei Gramakov'
   logo: '/assets/favicon-package/favicon.ico'
   comments:

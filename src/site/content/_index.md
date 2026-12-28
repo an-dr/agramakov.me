@@ -1,5 +1,3 @@
-<p style="font-size: 1.15em; color: var(--dark-blue); text-align: left;"><em>Human in development. Also software architect.</em></p>
-
 Hi, I'm Andrei. I respect your time. TL;DR:
 
 - **🧑‍💻 Embedded Software Engineer**
