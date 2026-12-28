@@ -10,7 +10,7 @@
 import os
 import subprocess
 import pathlib
-import distutils.spawn
+import shutil
 
 def get_date_string():
     import datetime
@@ -42,7 +42,7 @@ def convert_md_to_pdf(md_file, pdf_file, css_file, margin_top, margin_bottom, ma
                           "--pdf-engine-opt=--enable-local-file-access"])
 
 def _find_program(name):
-    return distutils.spawn.find_executable(name)
+    return shutil.which(name)
 
 def validate_env():
     for p in ["pandoc", "wkhtmltopdf"]:

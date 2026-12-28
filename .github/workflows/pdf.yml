@@ -32,7 +32,7 @@ jobs:
   #Generate pdf
   gen-pdf:
     name: 📑 CV - PDF
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04 # newer images no longer package wkhtmltopdf
     steps:
       - name: Checkout
         uses: actions/checkout@v3
