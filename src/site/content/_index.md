@@ -23,7 +23,7 @@ Hi, I'm Andrei. I respect your time. TL;DR:
 | --- |
 | --- |
 | 💼 [2N, an AXIS Company](https://www.2n.com/en-US/about-2n/) |
-| 🪪 Tech Lead & Software Architect ([*details*](https://an-dr.dev/cv-online/#employment-history))|
+| 🪪 Solution Architect ([*details*](https://an-dr.dev/cv-online/#employment-history))|
 | 📍 Prague, Czech Republic |
 
 <br>

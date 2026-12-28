@@ -69,12 +69,18 @@ and support my team in the development process.
 
 ## Employment History
 
+### Solution Architect
+
+**[2N TELEKOMUNIKACE](https://www.2n.com/), an [Axis](https://www.axis.com/) Company - Prague, Czech Republic**\
+*June 2026 - Now*
+
 ### Technical Team Lead
 
 **[2N TELEKOMUNIKACE](https://www.2n.com/), an [Axis](https://www.axis.com/) Company - Prague, Czech Republic**\
-*July 2025 - Now*
+*July 2025 - July 2026*\
+*1 year 1 month*
 
-I took technical leadearship over the team I worked in as a Senior Embedded Software Engineer and Software Architect.
+I took technical leadership over the team I worked in as a Senior Embedded Software Engineer and Software Architect.
 
 ### Software Architect
 
@@ -251,7 +257,7 @@ Tasks:
 
 **[Bauman Moscow State Technical University](http://www.bmstu.ru/) - Moscow, Russia**\
 *September 2015 - July 2018*\
-*3 years 11 months*
+*2 years 11 months*
 
 Activity: *My main area was in space data processing and recognition
 of the space satellites data. In parallel with work projects, I was
@@ -295,3 +301,7 @@ Tasks:
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------ |
 | **Personal characteristics** | `leader`, `proactive`, `collaborative`, `team player`, `positive`, `enthusiastic`, `consistent`, `detail-oriented` |
 | **Hobbies**                  | `robotics`, `wood crafting`, `photography`, `fine arts`, `literature`                                              |
+
+--- 
+
+_P.S. I still write and maintain this CV myself - to keep the human touch._
