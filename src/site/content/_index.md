@@ -7,7 +7,7 @@ Hi, I'm Andrei. I respect your time. TL;DR:
 - 📷 Hobby Photographer
 
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=flat&logo=gmail)](mailto:andrei@an-dr.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/agramakov)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/agrama)
 
 <br>
 
