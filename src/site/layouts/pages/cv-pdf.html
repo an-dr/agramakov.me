@@ -1,0 +1,66 @@
+{{- $pdf := "https://raw.githubusercontent.com/an-dr/agramakov.me/main/cv/Andrei_Gramakov_CV.pdf" -}}
+<!doctype html>
+<html lang="en">
+  {{ partial "head.html" . }}
+<body>
+  <a class="skip-link" href="#main">Skip to main</a>
+  <main id="main">
+  <div class="content">
+    {{ partial "header.html" . }}
+    <section>
+      <h2 class="post">{{ .Title }}</h2>
+      <p><a href="{{ $pdf }}" style="display: inline-block; padding: 0.4rem 1rem; border: 1px solid currentColor; border-radius: 6px;">Download PDF</a></p>
+      <p id="pdf-status">Loading the PDF…</p>
+      <div id="pdf-pages"></div>
+    </section>
+  </div>
+  </main>
+  <script type="module">
+    const base = "https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/";
+    const status = document.getElementById("pdf-status");
+    const pages = document.getElementById("pdf-pages");
+
+    try {
+      const pdfjs = await import(base + "pdf.min.mjs");
+      pdfjs.GlobalWorkerOptions.workerSrc = base + "pdf.worker.min.mjs";
+      const pdf = await pdfjs.getDocument({{ $pdf }}).promise;
+
+      for (let number = 1; number <= pdf.numPages; number++) {
+        const page = await pdf.getPage(number);
+        const size = page.getViewport({ scale: 1 });
+        // Render above the displayed size so the text stays sharp when zoomed
+        const viewport = page.getViewport({ scale: 2.5 });
+
+        const sheet = document.createElement("div");
+        sheet.style.cssText = "position: relative; margin-bottom: 1rem; box-shadow: 0 0 6px rgba(0,0,0,0.25);";
+        const canvas = document.createElement("canvas");
+        canvas.width = viewport.width;
+        canvas.height = viewport.height;
+        canvas.style.cssText = "display: block; width: 100%;";
+        sheet.append(canvas);
+        pages.append(sheet);
+        await page.render({ canvasContext: canvas.getContext("2d"), viewport }).promise;
+
+        // A canvas has no links, so put clickable areas over it
+        for (const annotation of await page.getAnnotations()) {
+          if (!annotation.url) continue;
+          const [x1, y1, x2, y2] = size.convertToViewportRectangle(annotation.rect);
+          const link = document.createElement("a");
+          link.href = annotation.url;
+          link.setAttribute("aria-label", annotation.url);
+          link.style.cssText = `position: absolute;
+            left: ${100 * Math.min(x1, x2) / size.width}%;
+            top: ${100 * Math.min(y1, y2) / size.height}%;
+            width: ${100 * Math.abs(x2 - x1) / size.width}%;
+            height: ${100 * Math.abs(y2 - y1) / size.height}%;`;
+          sheet.append(link);
+        }
+      }
+      status.remove();
+    } catch (error) {
+      console.error(error);
+      status.textContent = "The preview could not be loaded. Use the download button.";
+    }
+  </script>
+</body>
+</html>
