@@ -6,26 +6,26 @@
 }
 
 :root {
-    --dark-blue: #2659b7;
-    --fuchsia: #f42471;
-    --teal: #00bab3;
-    --gray-light: #9a9a9a;
-    --gray-dark: #8c8c8c;
-    --color-quaternary: #f6f6f6;
-    --color-quinary: #828282;
-    --color-light: #f5fefe;
-    --color-dark: #23a1a8;
-    --color-gray: #777;
+    --dark-blue: var(--ad-cobalt);
+    --fuchsia: var(--ad-pink);
+    --teal: var(--ad-teal);
+    --gray-light: var(--ad-text-3);
+    --gray-dark: var(--ad-text-3);
+    --color-quaternary: var(--ad-frame);
+    --color-quinary: var(--ad-text-3);
+    --color-light: var(--ad-card);
+    --color-dark: var(--ad-teal-dark);
+    --color-gray: var(--ad-text-3);
 }
 
 body {
-    font: 1rem/1.5 Poppins;
+    font: 1rem/1.5 var(--ad-font-site);
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     padding: 2rem;
-    background: #f6f6f6;
-    color: #828282;
+    background: var(--ad-frame);
+    color: var(--ad-text);
     /* font-weight: 600; */
 }
 
@@ -33,7 +33,7 @@ body {
     position: absolute;
     top: -40px;
     left: 0;
-    background: #eee;
+    background: var(--ad-soft);
     z-index: 100;
 }
 
@@ -53,7 +53,7 @@ b.heading-link {
     /* text-decoration: underline; */
     /* color: #00bab3; */
     white-space: nowrap;
-    color: #f42471;
+    color: var(--ad-pink);
     transition: 0.2s;
 }
 
@@ -76,7 +76,7 @@ h2 {
 }
 
 h2:first-letter {
-    color: #f42471;
+    color: var(--ad-pink);
 }
 
 h2.post {
@@ -123,21 +123,21 @@ header {
 }
 
 blockquote {
-    border-left: 5px solid #eee;
+    border-left: 5px solid var(--ad-line);
     padding-left: 1rem;
     margin: 0;
 }
 
 a,
 a:visited {
-    color: #00aaa4;
+    color: var(--ad-cobalt);
     transition: 0.2s;
     text-decoration: none;
 }
 
 a:hover,
 a.heading-link {
-    color: #f42471;
+    color: var(--ad-pink);
     transition: 0.2s;
     text-decoration: underline;
 }
@@ -153,7 +153,7 @@ code,
 pre {
     font-family: San Francisco Mono, Monaco, "Consolas", "Lucida Console", "DejaVu Sans Mono", "Bitstream Vera Sans Mono", monospace;
     font-size: inherit;
-    background: #ffffff;
+    background: var(--ad-card);
     /* color: #132c5ad3; */
     font-weight: 800;
     border-radius: 4px;
@@ -188,7 +188,7 @@ ol {
 }
 
 .meta {
-    color: #777;
+    color: var(--ad-text-3);
 }
 
 .content {
@@ -247,7 +247,7 @@ header ul a:first-child {
     margin-left: 0.5rem;
     height: 1px;
     border: 0;
-    border-bottom: 1px dotted #ccc;
+    border-bottom: 1px dotted var(--ad-card-edge);
     flex: 1 0 1rem;
 }
 
@@ -267,7 +267,7 @@ img {
 }
 
 .index-date {
-    color: #9a9a9a;
+    color: var(--ad-text-3);
 }
 
 .tags {
@@ -304,20 +304,20 @@ td {
     text-align: left;
     vertical-align: top;
     padding: 4px;
-    border-bottom: solid 1px var(--teal); 
-    border-top: solid 1px var(--teal); 
+    border-bottom: solid 1px var(--ad-line); 
+    border-top: solid 1px var(--ad-line); 
     /* border-left: solid 1px #f00; */
 }
 
 
 th {
-    background-color: #f2f2f2;
+    background-color: var(--ad-soft);
     display: none;
 }
 
 span {
     font-weight: 600;
-    color: #8c8c8c;
+    color: var(--ad-text-3);
     font-size: 0.8 em;
     text-decoration: none;
     transition: 0.2s;
@@ -328,7 +328,7 @@ span:hover,
 span.heading-link {
     /* text-decoration: underline; */
     /* color: #00bab3; */
-    color: #f42471;
+    color: var(--ad-pink);
     transition: 0.2s;
 }
 

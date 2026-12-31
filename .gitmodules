@@ -1,0 +1,3 @@
+[submodule "src/site/design"]
+	path = src/site/design
+	url = https://github.com/an-dr/an-dr-design.git

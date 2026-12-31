@@ -4,6 +4,13 @@ pagination.pagerSize: 3
 theme: 'maverick-mod'
 title: 'Andrei Gramakov'
 
+module:
+  mounts:
+    - source: static
+      target: static
+    - source: design/tokens/tokens.css
+      target: static/design/tokens.css
+
 permalinks:
   pages: '/:slug'
 
